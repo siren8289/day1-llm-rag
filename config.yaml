@@ -1,0 +1,14 @@
+data:
+  raw_path: "./data/raw/your_data.csv"
+  processed_path: "./data/processed/"
+  test_size: 0.3
+  random_seed: 42
+
+model:
+  learning_rate: 0.01
+  num_epochs: 100
+
+paths:
+  model_save: "./results/models/"
+  figures_save: "./results/figures/"
+  logs: "./logs/"

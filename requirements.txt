@@ -1,0 +1,10 @@
+setuptools>=68.0
+wheel>=0.41.0
+pandas
+numpy
+matplotlib
+seaborn
+torch
+scikit-learn
+pyyaml
+python-dotenv
